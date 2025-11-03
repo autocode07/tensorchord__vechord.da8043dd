@@ -1,0 +1,7 @@
+# syntax=v1
+
+
+def build():
+    base(dev=True, image="ubuntu:22.04")
+    install.uv()
+    shell("fish")
